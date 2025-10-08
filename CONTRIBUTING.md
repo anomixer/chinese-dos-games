@@ -1,57 +1,57 @@
-## 修改现有游戏信息
+## 修改現有遊戲資訊
 
-修改 `games.json` 文件，目前已有的键值为
+請修改 `games.json` 檔案，目前已有的鍵值為：
 
-* `identifier`: 游戏标识符
-* `name`: 游戏名称
-* `releaseYear`: 游戏发行年份
-* `keymaps`: 游戏操作键位
-* `executable`: 游戏执行文件
-* `links`: 游戏链接
-* `cheats`: 作弊命令
-* `coverFilename`: 封面图文件名称
-* `sha256`: 游戏压缩包的 `sha256` 值
+* `identifier`：遊戲標識符
+* `name`：遊戲名稱
+* `releaseYear`：遊戲發行年份
+* `keymaps`：遊戲操作鍵位
+* `executable`：遊戲執行檔
+* `links`：遊戲連結
+* `cheats`：作弊指令
+* `coverFilename`：封面圖檔名
+* `sha256`：遊戲壓縮檔（zip）的 `sha256` 值
 
-示例：
+範例：
 
 ``` json
-"仙剑奇侠传":{  
-   "identifier":"仙剑奇侠传",
-   "name":{  
-      "zh-Hans":"仙剑奇侠传",
-      "zh-Hant":"仙劍奇俠傳",
-      "en":"The Legend of Sword and Fairy"
-   },
-   "releaseYear":1995,
-   "executable":"PAL!.EXE",
-   "keymaps":{  
-      "←→↑↓":"移动",
-      "Alt":"显示菜单、取消操作",
-      "Enter/Ctrl/Space":"对话、调查、菜单选择"
-   },
-   "cheats":{  
-      "cass":"得到金钱250元（15%的概率是灾难）",
-      "vers":"显示版本",
-      "memy":"内存检查",
-      "test":"内存测试",
-      "joke":"海盗鱿鱼俱乐部图片",
-      "damn, darn,or heck":"住宅区的土地改划为教会",
-      "porn":"损失 $3,000"
-   },
-   "links":{  
-      "仙劍奇俠傳攻略":"https://chiuinan.github.io/game/game/intro/ch/c11/pal/"
-   },
-   "coverFilename":"cover.png",
-   "sha256":"ef209d15734a9e2e533d9a73f2550b3524be5c4cfd5b0ed68c82df6638784adb"
+"仙剑奇侠传": {
+  "identifier": "仙剑奇侠传",
+  "name": {
+    "zh-Hans": "仙剑奇侠传",
+    "zh-Hant": "仙劍奇俠傳",
+    "en": "The Legend of Sword and Fairy"
+  },
+  "releaseYear": 1995,
+  "executable": "PAL!.EXE",
+  "keymaps": {
+    "←→↑↓": "移動",
+    "Alt": "顯示選單、取消操作",
+    "Enter/Ctrl/Space": "對話、調查、選單選擇"
+  },
+  "cheats": {
+    "cass": "得到金錢250元（15%的機率是災難）",
+    "vers": "顯示版本",
+    "memy": "記憶體檢查",
+    "test": "記憶體測試",
+    "joke": "海盜魷魚俱樂部圖片",
+    "damn, darn,or heck": "住宅區的土地改劃為教會",
+    "porn": "損失 $3,000"
+  },
+  "links": {
+    "仙劍奇俠傳攻略": "https://chiuinan.github.io/game/game/intro/ch/c11/pal/"
+  },
+  "coverFilename": "cover.png",
+  "sha256": "ef209d15734a9e2e533d9a73f2550b3524be5c4cfd5b0ed68c82df6638784adb"
 }
 ```
 
-## 添加游戏
-在 `games.json` 中添加，具体可参考上面 `json` 示例，其中 `identifier`, `executable`, `sha256` 必需。
+## 新增遊戲
+請在 `games.json` 中新增，具體可參考上面的 `json` 範例，其中 `identifier`、`executable`、`sha256` 為必填。
 
-将游戏封面图片拷贝至 `img/<identifier>/cover.<suffix>`，将 `<identifier>` 修改为游戏标识符，`<suffix>` 修改为图片后缀名。
+將遊戲封面圖片複製至 `img/<identifier>/cover.<suffix>`，將 `<identifier>` 修改為遊戲標識符，`<suffix>` 修改為圖片副檔名。
 
-并将游戏文件打包为 `zip` 后缀，计算其 `sha256` 值。将其拷贝至 `bin/<identifier>.zip` 并测试运行。
+並將遊戲檔案打包為 zip，計算其 `sha256` 值；將其複製至 `bin/<identifier>.zip` 並測試執行。
 
-若运行成功，将 `zip` 文件发布至网上，并提 [Pull Request](https://github.com/rwv/chinese-dos-games/pulls)
+若測試成功，請將 `zip` 檔發佈至網路，並提交 [Pull Request](https://github.com/rwv/chinese-dos-games/pulls)
 
